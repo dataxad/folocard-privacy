@@ -1,8 +1,8 @@
 # Folocard Privacy Policy
 
-**Effective date:** September 10, 2026
+**Effective date:** December 23, 2026
 
-**App versions:** The Android behavior described below is for Folocard 0.11.
+**App versions:** The Android behavior described below is for Folocard 0.11 and 0.12.
 If you use an earlier version, also read **Earlier Versions: Optional Network
 Features** below. Features on other platforms may differ.
 
@@ -86,15 +86,19 @@ Policy](https://huggingface.co/privacy).
 
 ### Optional Public-Web Research
 
-When public-web research is enabled and an internet connection is available,
+Public-web research is on when you install the app. You can turn it off in
+settings. While it is on and an internet connection is available,
 Folocard can send search terms derived from the contact and saved context,
 requested URLs, and ordinary connection information to search providers and
-public websites. Terms may include a person's name, organization, or other
-context used in a research question. Those destinations receive the requests;
+public websites. Terms may include a person's name, organization, job title,
+email address, website, or other context used in a research question. Those destinations receive the requests;
 AI inference and the saved dossier remain on your device. Research settings
 control this activity, and enabled research can remain pending while offline.
-Folocard can use Brave Search; see the [Brave Search Privacy
-Notice](https://safe.search.brave.com/help/privacy-policy). Websites you visit
+Folocard uses Brave Search, and Exa or Parallel when Brave Search does not
+answer; see the [Brave Search Privacy
+Notice](https://safe.search.brave.com/help/privacy-policy) and the policies of
+[Exa](https://exa.ai/privacy-policy) and
+[Parallel](https://parallel.ai/privacy-policy). Websites you visit
 or query apply their own policies.
 
 ### Local AI Processing
